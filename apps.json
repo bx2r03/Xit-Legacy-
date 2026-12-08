@@ -7,5 +7,14 @@
     "url": "https://github.com/bx2r03/Xit-Legacy-/releases/download/v1/ShareBx.apk",
     "icon": "https://raw.githubusercontent.com/bx2r03/Xit-Legacy-/main/sharebx.png",
     "package": ""
+  },
+  {
+    "name": "Bx Pin",
+    "desc": "Download Pinterest videos",
+    "about": "Bx Pin lets you download videos from Pinterest. It also works as a floating panel, so you can use it while browsing without leaving the Pinterest app.",
+    "version": "1.0",
+    "url": "https://github.com/bx2r03/Xit-Legacy-/releases/download/v2/Bx.pin.apk",
+    "icon": "https://raw.githubusercontent.com/bx2r03/Xit-Legacy-/main/bxpin.png",
+    "package": ""
   }
 ]
