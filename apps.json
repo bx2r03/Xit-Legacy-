@@ -1,7 +1,9 @@
 [
   {
     "name": "ShareBx",
-    "desc": "Share app",
+    "desc": "Share your VPN connection with other phones",
+    "about": "ShareBx lets you share your phone's VPN internet with other devices. Phones connected to your share can browse through your VPN connection. It also includes a floating panel for quick access while you use other apps.",
+    "version": "1.0",
     "url": "https://github.com/bx2r03/Xit-Legacy-/releases/download/v1/ShareBx.apk",
     "icon": "https://raw.githubusercontent.com/bx2r03/Xit-Legacy-/main/sharebx.png",
     "package": ""
