@@ -3,7 +3,7 @@
     "name": "ShareBx",
     "desc": "Share app",
     "url": "https://github.com/bx2r03/Xit-Legacy-/releases/download/v1/ShareBx.apk",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/bx2r03/Xit-Legacy-/main/sharebx.png",
     "package": ""
   }
 ]
