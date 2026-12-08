@@ -16,5 +16,14 @@
     "url": "https://github.com/bx2r03/Xit-Legacy-/releases/download/v2/Bx.pin.apk",
     "icon": "https://raw.githubusercontent.com/bx2r03/Xit-Legacy-/main/bxpin.png",
     "package": ""
+  },
+  {
+    "name": "bx! curl",
+    "desc": "Convert curl commands into Python",
+    "about": "bx! curl transpiles curl commands into Python code. Paste a curl command and get the Python equivalent, ready to use in your scripts.",
+    "version": "1.0",
+    "url": "https://github.com/bx2r03/Xit-Legacy-/releases/download/v3/BxCurl.apk",
+    "icon": "https://raw.githubusercontent.com/bx2r03/Xit-Legacy-/main/bxcurl.png",
+    "package": ""
   }
 ]
